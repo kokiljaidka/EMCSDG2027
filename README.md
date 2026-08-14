@@ -1,2 +1,2 @@
-# EMCSDG2026
-3rd International Symposium on Emerging Media for Communicating SDGs
+# EMCSDG2027
+4th International Symposium on Emerging Media for Communicating SDGs
